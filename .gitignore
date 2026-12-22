@@ -33,3 +33,8 @@ var/
 Thumbs.db
 
 .codegraph/
+
+### Agent state: per developer and per tool, not shared knowledge
+.claude/agent-memory/
+.claude/settings.local.json
+.atl/
